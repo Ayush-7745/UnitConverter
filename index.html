@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Converter | Mernix Consulting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="converter-card">
+        <h1>Unit Converter</h1>
+
+        <input type="number" id="inputValue" placeholder="Enter Value" required>
+
+        <label>Category:</label>
+        <select id="category" onchange="updateUnits()">
+            <option value="time">Time</option>
+            <option value="distance">Distance</option>
+            <option value="speed">Speed</option>
+        </select>
+
+        <div class="unit-flex">
+            <div>
+                <label>From:</label>
+                <select id="fromUnit"></select>
+            </div>
+
+            <div>
+                <label>To:</label>
+                <select id="toUnit"></select>
+            </div>
+        </div>
+
+        <button onclick="performConversion()">Convert Now</button>
+
+        <div class="result-box">
+            <p id="result">Result: ---</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
